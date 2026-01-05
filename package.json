@@ -1,0 +1,49 @@
+{
+  "name": "@perkos/service-x402",
+  "version": "1.0.0",
+  "description": "Unified x402 payment protocol verification and settlement service",
+  "main": "dist/index.js",
+  "module": "dist/index.mjs",
+  "types": "dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.mjs",
+      "require": "./dist/index.js"
+    }
+  },
+  "files": [
+    "dist"
+  ],
+  "scripts": {
+    "build": "tsup src/index.ts --format cjs,esm --dts",
+    "prepublishOnly": "npm run build"
+  },
+  "keywords": [
+    "x402",
+    "payment",
+    "protocol",
+    "verification",
+    "settlement",
+    "ethereum",
+    "web3",
+    "crypto"
+  ],
+  "author": "PerkOS",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/PerkOS-xyz/pkg-service-x402"
+  },
+  "dependencies": {
+    "@perkos/types-x402": "^1.0.0",
+    "@perkos/util-chains": "^1.0.0",
+    "@perkos/scheme-exact": "^1.0.0",
+    "@perkos/scheme-deferred": "^1.0.0",
+    "viem": "^2.28.2"
+  },
+  "devDependencies": {
+    "tsup": "^8.5.0",
+    "typescript": "^5.8.3"
+  }
+}
